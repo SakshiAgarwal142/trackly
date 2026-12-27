@@ -66,13 +66,17 @@ A simple journal with one entry per day. Write as much or as little as you like,
 
 Two parts. Income sources is a short list of where your money comes from. Money log is a running record grouped by month. For each entry you note what it was, the amount, and whether it was money Received, money Spent, or Tab money (money set aside or owed). Each month shows a total, so you can see spending at a glance. A short guide inside the page explains how to log daily spends and upcoming bills, so you are never caught off guard.
 
-![Goals and trackers](assets/more.png)
+![Finance](assets/finance.png)
+
+### Vision board
+
+Your big goals for the year, shown as sticky notes with a progress bar at the top. Add a goal, and mark one done to watch the bar fill in. It is the picture of where you are headed, kept on its own tab so it stays easy to glance at and hard to ignore.
+
+![Vision board](assets/vision.png)
 
 ### More
 
-This tab holds the long term and support tools.
-
-- Goals for the year. Your big goals shown as sticky notes with a progress bar at the top. Mark a goal done and the bar moves.
+This tab holds the habit tracking and support tools.
 - Trackers. Habit trackers like exercise, reading, water, or anything you add. Tap a day to mark it done, see the current week, step through months, and watch your streak and monthly count grow. You can add your own trackers and hide the ones you do not use.
 - Weekends. A weekend only checklist shown as a grid across the Saturdays and Sundays of the month, for the things you only do on weekends.
 - Mindset. A set of cards for notes to yourself, reminders and motivation.
@@ -80,7 +84,7 @@ This tab holds the long term and support tools.
 - History. A list of your recent changes, which pairs with the Undo button so you can see and roll back what you edited.
 - Backup. Download a backup of everything as a file, copy it as text, or restore from a file or a pasted backup. Good to run once in a while so your data is safe.
 
-![Finance](assets/finance.png)
+![Trackers and weekends](assets/more.png)
 
 ## Your data stays yours
 

@@ -33,7 +33,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 main{max-width:820px;margin:0 auto;padding:0 max(4vw,14px)}
 .editnote{background:var(--go);color:#3a0d1a;border-radius:12px;padding:10px 14px;margin-top:14px;font-size:14px}
 </style>
-<div class="topw"><header class="tb"><button id="rl" aria-label="Refresh" title="Refresh">⟳</button><b id="pt">Today</b><small id="sync">Saved on this device</small><button id="undo" aria-label="Undo last change" title="Undo">↶</button><button id="edit">Edit</button></header><nav class="bn" id="bn"><a href="#today">My Day</a><a href="#plan">To-do</a><a href="#todo">Lists</a><a href="#career">Career</a><a href="#journal">Journal</a><a href="#finance">Finance</a><a href="#more">More</a></nav></div>
+<div class="topw"><header class="tb"><button id="rl" aria-label="Refresh" title="Refresh">⟳</button><b id="pt">Today</b><small id="sync">Saved on this device</small><button id="undo" aria-label="Undo last change" title="Undo">↶</button><button id="edit">Edit</button></header><nav class="bn" id="bn"><a href="#today">My Day</a><a href="#plan">To-do</a><a href="#todo">Lists</a><a href="#career">Career</a><a href="#journal">Journal</a><a href="#finance">Finance</a><a href="#vision">Vision board</a><a href="#more">More</a></nav></div>
 
 <style>
 .hero{background:linear-gradient(90deg,#800020,#4f0013);color:var(--cr);margin:0 calc(-1*max(4vw,14px));border-top:1px solid rgba(251,243,226,.15);padding:24px max(4vw,14px) 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
@@ -587,8 +587,7 @@ function histHTML(){if(!HIST.length)return'<p class="empty">No changes yet</p>';
 function pMore(){
  const sc=Object.keys(L.swim.days).filter(d=>L.swim.days[d]&&d.startsWith(iso(calM.swim[0],calM.swim[1],1).slice(0,7))).length;
  let st=0;for(let i=0;L.swim.days[iso(Y,M,D-i)];i++)st++;
- return`${visHTML()}
-${trkHTML()}${weHTML()}
+ return`${trkHTML()}${weHTML()}
   ${motivHTML()}
  <section class="sec" id="howto"><h2>How to use</h2><div class="card">${listHTML("howto","s_howto",()=>L.s_howto.items,{bul:1,nohd:1,add:edit,ph:"Add a line…"})}</div></section>
  <section class="sec"><h2>History</h2><div class="card" style="padding:6px 14px 10px">${histHTML()}</div></section>
@@ -657,7 +656,7 @@ function motivHTML(){const Cs=L.motiv.cats,Gs=L.motiv.groups||[],NC=["#ffe27a","
   if(op){if(items.length===1){h+=cardsOf(items[0][1])}else if(items.length){h+=`<div class="mvt" style="padding:4px 12px 6px">${items.map(([c,ci])=>tile(c,ci)).join("")}</div>`;if(mvCat!=null&&grpOf(Cs[mvCat])===g.id)h+=cardsOf(mvCat)}else h+=`<p class="empty">Add a heading to this group with Edit</p>`}
   h+=`</div>`});
  return h+`</section>`}
-const PG={today:["My Day",pToday],plan:["To-do",pPlan],todo:["Lists",()=>pSecs("todo","")],career:["Career",pCareer],journal:["Journal",pJournal],finance:["Finance",pFinance],more:["More",pMore]};
+const PG={today:["My Day",pToday],plan:["To-do",pPlan],todo:["Lists",()=>pSecs("todo","")],career:["Career",pCareer],journal:["Journal",pJournal],finance:["Finance",pFinance],vision:["Vision board",visHTML],more:["More",pMore]};
 const route=()=>{const h=location.hash.slice(1);return PG[h]?h:"today"};
 let DR={};try{DR=JSON.parse(localStorage.getItem("lb3d")||"{}")}catch(e){DR={}}
 const saveDR=()=>{try{localStorage.setItem("lb3d",JSON.stringify(DR))}catch(e){}};

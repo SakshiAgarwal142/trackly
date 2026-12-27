@@ -1,6 +1,4 @@
-# trackly
-
-**your life, tracked**
+# trackly - **your life, tracked**
 
 A single-page life planner that I built for myself and then cleaned up so anyone can use it. trackly keeps my day, my to-dos, my habits, my journal and my money in one calm place, in one file, with no app to install and no account needed.
 

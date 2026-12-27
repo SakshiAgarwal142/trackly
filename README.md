@@ -1,8 +1,10 @@
-# My Life Board
+# trackly
 
-A single-page life planner that I built for myself and then cleaned up so anyone can use it. It keeps my day, my to-dos, my habits, my journal and my money in one calm place, in one file, with no app to install and no account needed.
+**your life, tracked**
 
-![My Day](assets/myday.png)
+A single-page life planner that I built for myself and then cleaned up so anyone can use it. trackly keeps my day, my to-dos, my habits, my journal and my money in one calm place, in one file, with no app to install and no account needed.
+
+![trackly](assets/myday.png)
 
 ## Why I made this
 
@@ -14,7 +16,7 @@ So I built one board that I keep open in my browser all day. I check it in the m
 
 Pick whichever is easiest for you. You do not need to pay for anything.
 
-1. Open the live page: https://sakshiagarwal142.github.io/my-life-board/
+1. Open the live page: https://sakshiagarwal142.github.io/trackly/
 2. Or download the file and open it offline. Download `index.html` from this repo, then double click it. It opens in your browser and works with no internet.
 
 Both ways give you the full app. The only difference is where your data is saved, which I explain in the "Your data stays yours" section below.
